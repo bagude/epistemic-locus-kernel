@@ -1,0 +1,17 @@
+# Claude Code session machinery (worktrees live under .claude/worktrees/)
+# .claude/agents/reader.md is kernel law, not session machinery: it is the
+# static bias compiled into agent.md at spawn, so it is tracked.
+.claude/*
+!.claude/agents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# Locus runtime. Sandboxes and the evidence trail are per-run artifacts; the
+# trail is durable within a run and deliberately not repository state.
+runtime/
+runtime-evidence/
